@@ -1,34 +1,20 @@
+<!-- GITHUB STACK START -->
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
-         alt="Waving hand animated gif"
-         height="45"
-         width="45" /> , I'm Vedant Bansal</h1>
-<h2 align="center"> Fix the Cause ,  Not the Symptom</h2>
+<p align="center">
 
-<h1 >Try it out</h1>
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=vedantbansall&show_icons=true&hide_title=true&hide_border=true&bg_color=000000&title_color=00FFFF&text_color=00FFFF&icon_color=00FFFF" height="150"/> -->
 
-```
-npx parthchauhan
-```
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantbansall&layout=compact&hide_border=true&bg_color=000000&title_color=00FFFF&text_color=00FFFF" height="150"/> -->
 
-- 🌱 I’m currently exploring the world of **WEB3**
-
-- 👨‍💻 All of my projects are available at [Here](https://github.com/vedantbansall?tab=repositories)
-
-
-- 💬 Ask me about **Cyber Security, Web3 & DSA**
-
-
-
-  ![Parth's GitHub stats](https://github-readme-stats.vercel.app/api?username=vedantbansall&show_icons=true&theme=transparent)
-  
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/vedantbansal/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="vedantbansall" /></a>      
-<a href="https://twitter.com/unsolved_ved" target="blank"><img align="center" src="https://img.shields.io/twitter/follow/vedantbansall?logo=twitter&style=for-the-badge" alt="vedantbansall" /></a>
 </p>
 
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=vedantbansall&theme=black-ice&hide_border=true&background=000000&stroke=00FFFF&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF"/>
+</p>
 
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vedantbansall&theme=github_dark" />
+</p>
 
+<!-- GITHUB STACK END -->
 
-<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parth26nath&theme=github_dark" />
