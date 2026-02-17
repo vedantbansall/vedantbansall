@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**vedantbansall/vedantbansall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
+         alt="Waving hand animated gif"
+         height="45"
+         width="45" /> , I'm Vedant Bansal</h1>
+<h2 align="center"> Fix the Cause ,  Not the Symptom</h2>
 
-Here are some ideas to get you started:
+<h1 >Try it out</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```
+npx parthchauhan
+```
+
+- 🌱 I’m currently exploring the world of **WEB3**
+
+- 👨‍💻 All of my projects are available at [Here](https://github.com/vedantbansall?tab=repositories)
+
+
+- 💬 Ask me about **Cyber Security, Web3 & DSA**
+
+
+
+  ![Parth's GitHub stats](https://github-readme-stats.vercel.app/api?username=vedantbansall&show_icons=true&theme=transparent)
+  
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://www.linkedin.com/in/vedantbansal/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="vedantbansall" /></a>      
+<a href="https://twitter.com/unsolved_ved" target="blank"><img align="center" src="https://img.shields.io/twitter/follow/vedantbansall?logo=twitter&style=for-the-badge" alt="vedantbansall" /></a>
+</p>
+
+
+
+
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=parth26nath&theme=github_dark" />
